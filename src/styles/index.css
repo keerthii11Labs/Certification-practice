@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@theme {
+  --color-background: #fff;
+  --color-foreground: #20252b;
+  --color-card: #fff;
+  --color-card-foreground: #20252b;
+  --color-popover: #fff;
+  --color-popover-foreground: #20252b;
+  --color-primary: #c71931;
+  --color-primary-foreground: #fff;
+  --color-secondary: #eef0f3;
+  --color-secondary-foreground: #20252b;
+  --color-muted: #69717c;
+  --color-muted-foreground: #69717c;
+  --color-accent: #f6f7f9;
+  --color-accent-foreground: #20252b;
+  --color-destructive: #b91c37;
+  --color-border: #e2e6eb;
+  --color-input: #d7dce3;
+  --color-ring: #597cd8;
+  --color-page: #f6f7f9;
+  --color-ink: #20252b;
+  --color-line: #e2e6eb;
+  --color-brand: #c71931;
+  --color-brand-soft: #fff1f2;
+  --color-ok: #187548;
+  --color-ok-soft: #e9f8ee;
+  --color-bad-soft: #fff0f2;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-page text-ink font-sans antialiased;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  h1 {
+    @apply text-2xl font-bold tracking-tight md:text-4xl;
+  }
+  h2 {
+    @apply text-xl font-bold tracking-tight;
+  }
+  h3 {
+    @apply text-lg font-bold;
+  }
+}
